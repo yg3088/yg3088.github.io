@@ -8,3 +8,5 @@ lab*.ipynb
 
 # MyST build outputs
 _build
+
+/nyc_311_heat_hot_water.csv
