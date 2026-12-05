@@ -13,6 +13,7 @@ project:
     - file: index.md
     - file: lecture_16_example.ipynb
     - file: Project1_NYC_Class_Size.ipynb
+    - file: Project2_311_complaints_with_temperature.ipynb
     
 site:
   template: book-theme
