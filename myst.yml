@@ -14,6 +14,7 @@ project:
     - file: lecture_16_example.ipynb
     - file: Project1_NYC_Class_Size.ipynb
     - file: Project2_311_complaints_with_temperature.ipynb
+    - file: Project3_edu_labor_participation.ipynb
     
 site:
   template: book-theme
